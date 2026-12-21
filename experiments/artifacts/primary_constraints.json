@@ -1,0 +1,305 @@
+{
+  "hash": "497a210e6936a09478d293198243765bde05f2a013d205fc631f29f24a5bbee8",
+  "instances": [
+    {
+      "primary_id": "a_4_equality_01",
+      "support": 4,
+      "primary_family": "equality",
+      "canonical_constraint": "1*x_0 + 5*x_1 + 5*x_2 + 2*x_3 == 7"
+    },
+    {
+      "primary_id": "a_4_equality_02",
+      "support": 4,
+      "primary_family": "equality",
+      "canonical_constraint": "5*x_0 + 3*x_1 + 5*x_2 + 4*x_3 == 9"
+    },
+    {
+      "primary_id": "a_4_mixed_01",
+      "support": 4,
+      "primary_family": "mixed",
+      "canonical_constraint": "-1*x_0 + 4*x_1 - 4*x_2 + 3*x_3 <= 0"
+    },
+    {
+      "primary_id": "a_4_mixed_02",
+      "support": 4,
+      "primary_family": "mixed",
+      "canonical_constraint": "-1*x_0 - 5*x_1 + 3*x_2 + 3*x_3 <= 1"
+    },
+    {
+      "primary_id": "a_4_mixed_03",
+      "support": 4,
+      "primary_family": "mixed",
+      "canonical_constraint": "-3*x_0 - 5*x_1 - 3*x_2 + 3*x_3 <= -2"
+    },
+    {
+      "primary_id": "a_4_positive_01",
+      "support": 4,
+      "primary_family": "positive",
+      "canonical_constraint": "5*x_0 + 4*x_1 + 2*x_2 + 3*x_3 <= 4"
+    },
+    {
+      "primary_id": "a_4_positive_02",
+      "support": 4,
+      "primary_family": "positive",
+      "canonical_constraint": "1*x_0 + 4*x_1 + 3*x_2 + 5*x_3 <= 6"
+    },
+    {
+      "primary_id": "a_4_positive_03",
+      "support": 4,
+      "primary_family": "positive",
+      "canonical_constraint": "4*x_0 + 4*x_1 + 3*x_2 + 4*x_3 <= 7"
+    },
+    {
+      "primary_id": "a_4_quadratic_01",
+      "support": 4,
+      "primary_family": "quadratic",
+      "canonical_constraint": "1*x_0*x_0 + 1*x_0*x_1 + 3*x_0*x_2 + 1*x_0*x_3 + 2*x_1*x_1 + 2*x_1*x_2 + 1*x_1*x_3 + 3*x_2*x_2 + 1*x_2*x_3 + 1*x_3*x_3 <= 7"
+    },
+    {
+      "primary_id": "a_4_quadratic_02",
+      "support": 4,
+      "primary_family": "quadratic",
+      "canonical_constraint": "1*x_0*x_0 + 1*x_0*x_1 + 1*x_0*x_2 + 1*x_0*x_3 + 2*x_1*x_1 + 1*x_1*x_2 + 2*x_1*x_3 + 1*x_2*x_2 + 3*x_2*x_3 + 2*x_3*x_3 <= 7"
+    },
+    {
+      "primary_id": "a_5_equality_01",
+      "support": 5,
+      "primary_family": "equality",
+      "canonical_constraint": "3*x_0 + 1*x_1 + 4*x_2 + 3*x_3 + 2*x_4 == 5"
+    },
+    {
+      "primary_id": "a_5_equality_02",
+      "support": 5,
+      "primary_family": "equality",
+      "canonical_constraint": "3*x_0 + 4*x_1 + 5*x_2 + 3*x_3 + 1*x_4 == 9"
+    },
+    {
+      "primary_id": "a_5_equality_03",
+      "support": 5,
+      "primary_family": "equality",
+      "canonical_constraint": "4*x_0 + 4*x_1 + 1*x_2 + 2*x_3 + 4*x_4 == 9"
+    },
+    {
+      "primary_id": "a_5_mixed_01",
+      "support": 5,
+      "primary_family": "mixed",
+      "canonical_constraint": "-4*x_0 + 1*x_1 - 2*x_2 + 3*x_3 + 3*x_4 <= 2"
+    },
+    {
+      "primary_id": "a_5_mixed_02",
+      "support": 5,
+      "primary_family": "mixed",
+      "canonical_constraint": "4*x_0 - 2*x_1 - 5*x_2 - 3*x_3 + 2*x_4 <= -4"
+    },
+    {
+      "primary_id": "a_5_positive_01",
+      "support": 5,
+      "primary_family": "positive",
+      "canonical_constraint": "4*x_0 + 2*x_1 + 2*x_2 + 3*x_3 + 1*x_4 <= 5"
+    },
+    {
+      "primary_id": "a_5_positive_02",
+      "support": 5,
+      "primary_family": "positive",
+      "canonical_constraint": "5*x_0 + 2*x_1 + 2*x_2 + 1*x_3 + 4*x_4 <= 5"
+    },
+    {
+      "primary_id": "a_5_quadratic_01",
+      "support": 5,
+      "primary_family": "quadratic",
+      "canonical_constraint": "1*x_0*x_0 + 3*x_0*x_1 + 1*x_0*x_2 + 3*x_0*x_3 + 3*x_0*x_4 + 2*x_1*x_1 + 2*x_1*x_2 + 2*x_1*x_3 + 3*x_1*x_4 + 2*x_2*x_2 + 1*x_2*x_3 + 1*x_2*x_4 + 3*x_3*x_3 + 3*x_3*x_4 + 2*x_4*x_4 <= 12"
+    },
+    {
+      "primary_id": "a_5_quadratic_02",
+      "support": 5,
+      "primary_family": "quadratic",
+      "canonical_constraint": "3*x_0*x_0 + 1*x_0*x_1 + 1*x_0*x_2 + 2*x_0*x_3 + 3*x_0*x_4 + 3*x_1*x_1 + 1*x_1*x_2 + 3*x_1*x_3 + 1*x_1*x_4 + 2*x_2*x_2 + 1*x_2*x_3 + 3*x_2*x_4 + 2*x_3*x_3 + 1*x_3*x_4 + 1*x_4*x_4 <= 12"
+    },
+    {
+      "primary_id": "a_5_quadratic_03",
+      "support": 5,
+      "primary_family": "quadratic",
+      "canonical_constraint": "2*x_0*x_0 + 2*x_0*x_1 + 1*x_0*x_2 + 3*x_0*x_3 + 1*x_0*x_4 + 2*x_1*x_1 + 1*x_1*x_2 + 2*x_1*x_3 + 2*x_1*x_4 + 3*x_2*x_2 + 2*x_2*x_3 + 2*x_2*x_4 + 3*x_3*x_3 + 2*x_3*x_4 + 3*x_4*x_4 <= 12"
+    },
+    {
+      "primary_id": "a_6_equality_01",
+      "support": 6,
+      "primary_family": "equality",
+      "canonical_constraint": "4*x_0 + 3*x_1 + 3*x_2 + 1*x_3 + 3*x_4 + 4*x_5 == 8"
+    },
+    {
+      "primary_id": "a_6_equality_02",
+      "support": 6,
+      "primary_family": "equality",
+      "canonical_constraint": "4*x_0 + 1*x_1 + 2*x_2 + 3*x_3 + 5*x_4 + 2*x_5 == 6"
+    },
+    {
+      "primary_id": "a_6_mixed_01",
+      "support": 6,
+      "primary_family": "mixed",
+      "canonical_constraint": "-3*x_0 + 5*x_1 + 5*x_2 - 2*x_3 + 5*x_4 - 2*x_5 <= 6"
+    },
+    {
+      "primary_id": "a_6_mixed_02",
+      "support": 6,
+      "primary_family": "mixed",
+      "canonical_constraint": "1*x_0 - 4*x_1 + 4*x_2 + 4*x_3 - 4*x_4 + 3*x_5 <= 2"
+    },
+    {
+      "primary_id": "a_6_mixed_03",
+      "support": 6,
+      "primary_family": "mixed",
+      "canonical_constraint": "1*x_0 - 1*x_1 + 2*x_2 + 1*x_3 - 3*x_4 + 4*x_5 <= 2"
+    },
+    {
+      "primary_id": "a_6_positive_01",
+      "support": 6,
+      "primary_family": "positive",
+      "canonical_constraint": "3*x_0 + 4*x_1 + 1*x_2 + 4*x_3 + 3*x_4 + 5*x_5 <= 9"
+    },
+    {
+      "primary_id": "a_6_positive_02",
+      "support": 6,
+      "primary_family": "positive",
+      "canonical_constraint": "5*x_0 + 1*x_1 + 5*x_2 + 5*x_3 + 2*x_4 + 2*x_5 <= 12"
+    },
+    {
+      "primary_id": "a_6_positive_03",
+      "support": 6,
+      "primary_family": "positive",
+      "canonical_constraint": "2*x_0 + 5*x_1 + 3*x_2 + 5*x_3 + 3*x_4 + 3*x_5 <= 8"
+    },
+    {
+      "primary_id": "a_6_quadratic_01",
+      "support": 6,
+      "primary_family": "quadratic",
+      "canonical_constraint": "1*x_0*x_0 + 3*x_0*x_1 + 2*x_0*x_2 + 1*x_0*x_3 + 2*x_0*x_4 + 1*x_0*x_5 + 1*x_1*x_1 + 2*x_1*x_2 + 3*x_1*x_3 + 1*x_1*x_4 + 1*x_1*x_5 + 1*x_2*x_2 + 3*x_2*x_3 + 3*x_2*x_4 + 2*x_2*x_5 + 3*x_3*x_3 + 2*x_3*x_4 + 2*x_3*x_5 + 3*x_4*x_4 + 2*x_4*x_5 + 3*x_5*x_5 <= 19"
+    },
+    {
+      "primary_id": "a_6_quadratic_02",
+      "support": 6,
+      "primary_family": "quadratic",
+      "canonical_constraint": "1*x_0*x_0 + 3*x_0*x_1 + 2*x_0*x_2 + 3*x_0*x_3 + 2*x_0*x_4 + 3*x_0*x_5 + 2*x_1*x_1 + 2*x_1*x_2 + 2*x_1*x_3 + 2*x_1*x_4 + 1*x_1*x_5 + 2*x_2*x_2 + 1*x_2*x_3 + 1*x_2*x_4 + 2*x_2*x_5 + 1*x_3*x_3 + 3*x_3*x_4 + 2*x_3*x_5 + 1*x_4*x_4 + 2*x_4*x_5 + 2*x_5*x_5 <= 26"
+    },
+    {
+      "primary_id": "a_7_equality_01",
+      "support": 7,
+      "primary_family": "equality",
+      "canonical_constraint": "4*x_0 + 4*x_1 + 3*x_2 + 4*x_3 + 1*x_4 + 5*x_5 + 3*x_6 == 16"
+    },
+    {
+      "primary_id": "a_7_equality_02",
+      "support": 7,
+      "primary_family": "equality",
+      "canonical_constraint": "1*x_0 + 3*x_1 + 4*x_2 + 3*x_3 + 3*x_4 + 1*x_5 + 2*x_6 == 6"
+    },
+    {
+      "primary_id": "a_7_equality_03",
+      "support": 7,
+      "primary_family": "equality",
+      "canonical_constraint": "2*x_0 + 4*x_1 + 4*x_2 + 4*x_3 + 2*x_4 + 5*x_5 + 1*x_6 == 9"
+    },
+    {
+      "primary_id": "a_7_mixed_01",
+      "support": 7,
+      "primary_family": "mixed",
+      "canonical_constraint": "3*x_0 - 5*x_1 + 5*x_2 - 1*x_3 - 2*x_4 + 5*x_5 - 1*x_6 <= 2"
+    },
+    {
+      "primary_id": "a_7_mixed_02",
+      "support": 7,
+      "primary_family": "mixed",
+      "canonical_constraint": "3*x_0 - 4*x_1 - 5*x_2 - 4*x_3 - 3*x_4 - 3*x_5 - 3*x_6 <= -8"
+    },
+    {
+      "primary_id": "a_7_positive_01",
+      "support": 7,
+      "primary_family": "positive",
+      "canonical_constraint": "2*x_0 + 4*x_1 + 1*x_2 + 1*x_3 + 4*x_4 + 2*x_5 + 3*x_6 <= 5"
+    },
+    {
+      "primary_id": "a_7_positive_02",
+      "support": 7,
+      "primary_family": "positive",
+      "canonical_constraint": "5*x_0 + 5*x_1 + 4*x_2 + 2*x_3 + 1*x_4 + 2*x_5 + 1*x_6 <= 9"
+    },
+    {
+      "primary_id": "a_7_quadratic_01",
+      "support": 7,
+      "primary_family": "quadratic",
+      "canonical_constraint": "1*x_0*x_0 + 2*x_0*x_1 + 1*x_0*x_2 + 2*x_0*x_3 + 2*x_0*x_4 + 2*x_0*x_5 + 3*x_0*x_6 + 3*x_1*x_1 + 3*x_1*x_2 + 3*x_1*x_3 + 1*x_1*x_4 + 1*x_1*x_5 + 3*x_1*x_6 + 1*x_2*x_2 + 1*x_2*x_3 + 2*x_2*x_4 + 2*x_2*x_5 + 2*x_2*x_6 + 2*x_3*x_3 + 1*x_3*x_4 + 3*x_3*x_5 + 1*x_3*x_6 + 1*x_4*x_4 + 1*x_4*x_5 + 2*x_4*x_6 + 2*x_5*x_5 + 2*x_5*x_6 + 3*x_6*x_6 <= 28"
+    },
+    {
+      "primary_id": "a_7_quadratic_02",
+      "support": 7,
+      "primary_family": "quadratic",
+      "canonical_constraint": "1*x_0*x_0 + 2*x_0*x_1 + 2*x_0*x_2 + 1*x_0*x_3 + 3*x_0*x_4 + 1*x_0*x_5 + 3*x_0*x_6 + 1*x_1*x_1 + 3*x_1*x_2 + 2*x_1*x_3 + 3*x_1*x_4 + 1*x_1*x_5 + 2*x_1*x_6 + 3*x_2*x_2 + 3*x_2*x_3 + 3*x_2*x_4 + 3*x_2*x_5 + 3*x_2*x_6 + 2*x_3*x_3 + 2*x_3*x_4 + 2*x_3*x_5 + 2*x_3*x_6 + 1*x_4*x_4 + 2*x_4*x_5 + 3*x_4*x_6 + 3*x_5*x_5 + 2*x_5*x_6 + 3*x_6*x_6 <= 33"
+    },
+    {
+      "primary_id": "a_7_quadratic_03",
+      "support": 7,
+      "primary_family": "quadratic",
+      "canonical_constraint": "2*x_0*x_0 + 3*x_0*x_1 + 3*x_0*x_2 + 2*x_0*x_3 + 2*x_0*x_4 + 1*x_0*x_5 + 3*x_0*x_6 + 1*x_1*x_1 + 1*x_1*x_2 + 1*x_1*x_3 + 3*x_1*x_4 + 1*x_1*x_5 + 1*x_1*x_6 + 1*x_2*x_2 + 1*x_2*x_3 + 1*x_2*x_4 + 1*x_2*x_5 + 3*x_2*x_6 + 1*x_3*x_3 + 2*x_3*x_4 + 1*x_3*x_5 + 1*x_3*x_6 + 3*x_4*x_4 + 3*x_4*x_5 + 2*x_4*x_6 + 2*x_5*x_5 + 3*x_5*x_6 + 3*x_6*x_6 <= 25"
+    },
+    {
+      "primary_id": "a_8_equality_01",
+      "support": 8,
+      "primary_family": "equality",
+      "canonical_constraint": "4*x_0 + 1*x_1 + 1*x_2 + 3*x_3 + 1*x_4 + 2*x_5 + 4*x_6 + 1*x_7 == 9"
+    },
+    {
+      "primary_id": "a_8_equality_02",
+      "support": 8,
+      "primary_family": "equality",
+      "canonical_constraint": "1*x_0 + 1*x_1 + 3*x_2 + 4*x_3 + 1*x_4 + 2*x_5 + 5*x_6 + 5*x_7 == 11"
+    },
+    {
+      "primary_id": "a_8_mixed_01",
+      "support": 8,
+      "primary_family": "mixed",
+      "canonical_constraint": "-1*x_0 + 2*x_1 + 5*x_2 - 2*x_3 + 5*x_4 - 3*x_5 + 4*x_6 + 3*x_7 <= 6"
+    },
+    {
+      "primary_id": "a_8_mixed_02",
+      "support": 8,
+      "primary_family": "mixed",
+      "canonical_constraint": "4*x_0 - 2*x_1 + 1*x_2 - 1*x_3 + 3*x_4 + 5*x_5 + 1*x_6 - 3*x_7 <= 3"
+    },
+    {
+      "primary_id": "a_8_mixed_03",
+      "support": 8,
+      "primary_family": "mixed",
+      "canonical_constraint": "5*x_0 - 1*x_1 + 4*x_2 - 3*x_3 + 4*x_4 + 4*x_5 - 3*x_6 + 2*x_7 <= 5"
+    },
+    {
+      "primary_id": "a_8_positive_01",
+      "support": 8,
+      "primary_family": "positive",
+      "canonical_constraint": "1*x_0 + 1*x_1 + 5*x_2 + 5*x_3 + 3*x_4 + 1*x_5 + 4*x_6 + 2*x_7 <= 8"
+    },
+    {
+      "primary_id": "a_8_positive_02",
+      "support": 8,
+      "primary_family": "positive",
+      "canonical_constraint": "5*x_0 + 3*x_1 + 2*x_2 + 1*x_3 + 5*x_4 + 4*x_5 + 5*x_6 + 4*x_7 <= 16"
+    },
+    {
+      "primary_id": "a_8_positive_03",
+      "support": 8,
+      "primary_family": "positive",
+      "canonical_constraint": "5*x_0 + 5*x_1 + 5*x_2 + 4*x_3 + 4*x_4 + 5*x_5 + 2*x_6 + 3*x_7 <= 13"
+    },
+    {
+      "primary_id": "a_8_quadratic_01",
+      "support": 8,
+      "primary_family": "quadratic",
+      "canonical_constraint": "3*x_0*x_0 + 1*x_0*x_1 + 1*x_0*x_2 + 3*x_0*x_3 + 3*x_0*x_4 + 3*x_0*x_5 + 1*x_0*x_6 + 3*x_0*x_7 + 1*x_1*x_1 + 3*x_1*x_2 + 1*x_1*x_3 + 1*x_1*x_4 + 2*x_1*x_5 + 3*x_1*x_6 + 3*x_1*x_7 + 1*x_2*x_2 + 1*x_2*x_3 + 1*x_2*x_4 + 2*x_2*x_5 + 2*x_2*x_6 + 1*x_2*x_7 + 3*x_3*x_3 + 3*x_3*x_4 + 2*x_3*x_5 + 2*x_3*x_6 + 1*x_3*x_7 + 3*x_4*x_4 + 1*x_4*x_5 + 2*x_4*x_6 + 3*x_4*x_7 + 3*x_5*x_5 + 2*x_5*x_6 + 1*x_5*x_7 + 1*x_6*x_6 + 3*x_6*x_7 + 2*x_7*x_7 <= 35"
+    },
+    {
+      "primary_id": "a_8_quadratic_02",
+      "support": 8,
+      "primary_family": "quadratic",
+      "canonical_constraint": "3*x_0*x_0 + 2*x_0*x_1 + 1*x_0*x_2 + 2*x_0*x_3 + 1*x_0*x_4 + 2*x_0*x_5 + 3*x_0*x_6 + 1*x_0*x_7 + 3*x_1*x_1 + 3*x_1*x_2 + 1*x_1*x_3 + 1*x_1*x_4 + 3*x_1*x_5 + 3*x_1*x_6 + 3*x_1*x_7 + 3*x_2*x_2 + 1*x_2*x_3 + 1*x_2*x_4 + 3*x_2*x_5 + 2*x_2*x_6 + 2*x_2*x_7 + 1*x_3*x_3 + 3*x_3*x_4 + 3*x_3*x_5 + 1*x_3*x_6 + 2*x_3*x_7 + 2*x_4*x_4 + 2*x_4*x_5 + 1*x_4*x_6 + 2*x_4*x_7 + 1*x_5*x_5 + 1*x_5*x_6 + 3*x_5*x_7 + 2*x_6*x_6 + 1*x_6*x_7 + 2*x_7*x_7 <= 28"
+    }
+  ]
+}

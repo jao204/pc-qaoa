@@ -1,0 +1,20 @@
+{
+  "identity": "d05e8f64cf9e6821f07e629986eb87f48b28a1cb4b93b70c023a4894a784bb53",
+  "instance_id": "b_4_overlapping_02",
+  "condition": "maximum",
+  "rule": "maximum",
+  "delta": 6.0,
+  "selectable": true,
+  "n_x": 4,
+  "regime": "overlapping",
+  "n_slack": 8,
+  "n_total": 12,
+  "depth": 5,
+  "p_optimal": 0.0636,
+  "p_feasible": 0.0636,
+  "exact_p_optimal": 0.06251940046832619,
+  "exact_p_feasible": 0.06251940046832619,
+  "compile_seconds": 0.11399389104917645,
+  "optimize_seconds": 44.520293028559536,
+  "process_peak_rss_mb": 2138.0234375
+}

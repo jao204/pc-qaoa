@@ -1,0 +1,20 @@
+{
+  "identity": "af73c090b11f3cf74e7ed4f90b9bb46099b7fac6155257c2b602117eb9044336",
+  "instance_id": "b_5_disjoint_01",
+  "condition": "local",
+  "rule": "local",
+  "delta": 16.0,
+  "selectable": true,
+  "n_x": 5,
+  "regime": "disjoint",
+  "n_slack": 5,
+  "n_total": 10,
+  "depth": 5,
+  "p_optimal": 0.0385,
+  "p_feasible": 0.5357999999999999,
+  "exact_p_optimal": 0.03874193390458566,
+  "exact_p_feasible": 0.5283742418582968,
+  "compile_seconds": 0.03422770882025361,
+  "optimize_seconds": 12.802987490780652,
+  "process_peak_rss_mb": 1780.5625
+}

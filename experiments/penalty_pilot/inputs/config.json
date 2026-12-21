@@ -1,0 +1,29 @@
+{
+  "dataset_seed": 42,
+  "training_seed": 7,
+  "sampling_seed": 19,
+  "checkpoint_steps": 10,
+  "study_b": {
+    "sizes": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "per_regime": 2,
+    "methods": [
+      "range",
+      "feasible",
+      "verma_lewis",
+      "local",
+      "maximum"
+    ],
+    "max_depth": 5,
+    "restarts": 10,
+    "steps": 50,
+    "learning_rate": 0.01,
+    "shots": 10000
+  },
+  "profile": "full"
+}

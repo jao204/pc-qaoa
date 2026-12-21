@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+**/.ipynb_checkpoints/
+pat.txt
+email.txt
+
+# Temp / scratch and LaTeX build intermediates
+tmp_test_*.py
+*.aux
+*.log
+*.out
+
+# Optimizer checkpoints and process locks
+**/checkpoint.pkl
+**/checkpoint.previous.pkl
+**/.run.lock
+
+# Virtual environment, test cache, and generated paper outputs
+.venv/
+.pytest_cache/
+paper_outputs/

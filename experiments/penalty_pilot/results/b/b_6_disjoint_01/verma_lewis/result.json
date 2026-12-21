@@ -1,0 +1,20 @@
+{
+  "identity": "b9a2e60c2225b7d6bff0a2aad6afca9fea05f7429c049d853ca5d97653177096",
+  "instance_id": "b_6_disjoint_01",
+  "condition": "verma_lewis",
+  "rule": "verma_lewis",
+  "delta": 14.0,
+  "selectable": true,
+  "n_x": 6,
+  "regime": "disjoint",
+  "n_slack": 0,
+  "n_total": 6,
+  "depth": 5,
+  "p_optimal": 0.2463,
+  "p_feasible": 0.7037,
+  "exact_p_optimal": 0.2459392734765691,
+  "exact_p_feasible": 0.7100241114932931,
+  "compile_seconds": 0.005979984533041716,
+  "optimize_seconds": 1.6414740080945194,
+  "process_peak_rss_mb": 1000.5625
+}

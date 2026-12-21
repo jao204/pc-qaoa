@@ -1,0 +1,10 @@
+{
+  "condition": "range",
+  "rule": "range",
+  "mean_sampled_p_optimal": 0.123775,
+  "criterion": "mean sampled P(opt) at final depth",
+  "depth": 5,
+  "shots": 10000,
+  "n_cops": 20,
+  "run_id": "c73c8468a3ddd6576042d1e0ebc8fd315b05860a9a7c1aaa843a5d4b3fdc0019"
+}

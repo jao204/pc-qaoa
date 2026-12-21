@@ -1,0 +1,20 @@
+{
+  "identity": "0a23e6373b2493a7aaff034e4b2d2fafb587713b2b76e4ef7c3dae47d8e4c190",
+  "instance_id": "b_5_disjoint_01",
+  "condition": "feasible",
+  "rule": "feasible",
+  "delta": 22.0,
+  "selectable": true,
+  "n_x": 5,
+  "regime": "disjoint",
+  "n_slack": 5,
+  "n_total": 10,
+  "depth": 5,
+  "p_optimal": 0.0451,
+  "p_feasible": 0.5057,
+  "exact_p_optimal": 0.044130354695947484,
+  "exact_p_feasible": 0.5038453830682802,
+  "compile_seconds": 0.03369863657280803,
+  "optimize_seconds": 12.630406822543591,
+  "process_peak_rss_mb": 1780.5625
+}

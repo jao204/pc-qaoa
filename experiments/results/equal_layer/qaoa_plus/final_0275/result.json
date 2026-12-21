@@ -1,0 +1,20 @@
+{
+  "identity": "2dee06592fa1cc78c23923d0be9ec8aadf1e6503a9c317098bb70a89230034b1",
+  "instance_id": "final_0275",
+  "method": "qaoa_plus",
+  "n_x": 10,
+  "depth": 5,
+  "n_total": 10,
+  "n_slack": 0,
+  "compiled": false,
+  "execution_backend": "NumPy exact adjoint; JAX PRNG and NumPy Adam; no circuit compilation",
+  "compile_seconds": 0.0,
+  "optimize_seconds": 33.02099467534572,
+  "prepare_seconds": 33.08232939243317,
+  "probability_seconds": 0.012972191907465458,
+  "process_peak_rss_mb": 425.56640625,
+  "p_optimal": 0.6202,
+  "p_feasible": 0.9999999999999998,
+  "exact_p_optimal": 0.6171911382701797,
+  "exact_p_feasible": 1.0000000000000002
+}

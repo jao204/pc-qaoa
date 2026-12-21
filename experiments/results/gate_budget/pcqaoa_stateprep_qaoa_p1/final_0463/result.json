@@ -1,0 +1,13 @@
+{
+  "identity": "53116e21b14dcc6f36efb1f5203d9265a57337b753c969bd5caabbb836e0ce1c",
+  "instance_id": "final_0463",
+  "method": "pcqaoa_stateprep",
+  "maximum_depth": 261,
+  "completed_comparisons": [
+    1
+  ],
+  "new_optimization_seconds": 4856.948808513815,
+  "imported_optimization_seconds": 2.563021376961842,
+  "compile_seconds": 0.0,
+  "prepare_seconds": 0.22534175706095994
+}
